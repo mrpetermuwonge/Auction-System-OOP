@@ -5,7 +5,7 @@ package uganda.auctionsystem;
 
 /**
  *
- * @author anita
+ * @author peter muwonge
  */
 
 //expected out put if  users enters the following;RegNo: UBA123X  
